@@ -13,6 +13,9 @@ I build web apps and APIs, mostly with JavaScript and TypeScript, and I'm availa
 
 ## Featured projects
 
+**[Release Radar](https://github.com/iuridias/release-radar)**: a local app I use to follow the releases of more than 100 open source projects. It checks GitHub automatically, highlights what is new and organizes the downloads on the PC.
+`Python` `FastAPI` `SQLite` `JavaScript`
+
 **[Sheet to Dashboard](https://github.com/iuridias/sheet-to-dashboard)** ([live demo](https://sheet-to-dashboard.vercel.app)): a demo project that turns a sales spreadsheet into a dashboard. It checks every row, points out the problems and exports Excel and PDF reports, in English and Portuguese.
 `Python` `FastAPI` `pandas` `React` `TypeScript`
 
