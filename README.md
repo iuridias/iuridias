@@ -1,6 +1,6 @@
 # Hi, I'm Iuri Dias 👋
 
-Implementation Analyst and full stack developer based in Rio de Janeiro, Brazil.
+Implementation Analyst and full stack developer based in Rio de Janeiro, Brazil, with a degree in Systems Analysis and Development.
 
 I build web apps and APIs, mostly with JavaScript and TypeScript, and I'm available for freelance projects.
 
