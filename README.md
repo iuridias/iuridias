@@ -11,7 +11,10 @@ I build web apps and APIs, mostly with JavaScript and TypeScript, and I'm availa
 - **Databases:** MongoDB, MySQL, PostgreSQL (Supabase)
 - **Mobile:** Flutter
 
-## Featured project
+## Featured projects
+
+**[Sheet to Dashboard](https://github.com/iuridias/sheet-to-dashboard)** ([live demo](https://sheet-to-dashboard.vercel.app)): a demo project that turns a sales spreadsheet into a dashboard. It checks every row, points out the problems and exports Excel and PDF reports, in English and Portuguese.
+`Python` `FastAPI` `pandas` `React` `TypeScript`
 
 **[Stock Control API](https://github.com/iuridias/stock-control)**: a REST API for managing the inventory of a clothing store, built as a university extension project. It has JWT authentication, protection against negative stock, a movement history per user and Swagger docs.
 `Node.js` `Express` `MongoDB`
