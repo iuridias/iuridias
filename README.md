@@ -1,36 +1,35 @@
-# Olá, eu sou o Iuri Dias! 👋
-29 anos. Rio de Janeiro, Brasil
+# Hi, I'm Iuri Dias 👋
 
-- 📚 Full Stack em desenvolvimento
-- 🧰 Analista de Implantação
-- 💻 Microsoft Office Specialist
-- 🖥️ Apaixonado por tecnologia
-- 🎮 Gamer nas horas vagas
+Implementation Analyst and full stack developer based in Rio de Janeiro, Brazil.
 
-## Confira meu portfólio:
-<div>
-  <a href="https://iuridias.github.io" target="_blank"><img src="https://img.shields.io/badge/GitHub_Pages-100000?style=for-the-badge&logo=github&logoColor=white" target="_blank"></a>
-</div>
+I build web apps and APIs, mostly with JavaScript and TypeScript, and I'm available for freelance projects.
 
-### Ferramentas e tecnologias:
-<div>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="50" height="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="50" height="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="50" height="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="50" height="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original-wordmark.svg" width="55" height="55"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="50" height="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original-wordmark.svg" width="55" height="55"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="50" height="50" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="50" height="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/unity/unity-original.svg" width="50" height="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" width="50" height="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" width="50" height="50"/>
-  
-</div>
+## Tech stack
 
-### Contatos:
-<div>
-<a  href="https://instagram.com/iuriidias"  target="_blank"><img  src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white"  target="_blank"></a>
-<a  href = "mailto:iuridias.mw@gmail.com"><img  src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"  target="_blank"></a> <a  href="https://br.linkedin.com/in/iuridias-"  target="_blank"><img  src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"  target="_blank"></a>
-</div>
+- **Front end:** React, Next.js, TypeScript, HTML, CSS
+- **Back end:** Node.js, Express, Python, REST APIs
+- **Databases:** MongoDB, MySQL, PostgreSQL (Supabase)
+- **Mobile:** Flutter
+
+## Featured project
+
+**[Stock Control API](https://github.com/iuridias/stock-control)**: a REST API for managing the inventory of a clothing store, built as a university extension project. It has JWT authentication, protection against negative stock, a movement history per user and Swagger docs.
+`Node.js` `Express` `MongoDB`
+
+My course projects and exercises are in [estudos](https://github.com/iuridias/estudos).
+
+## Games and homebrew 🎮
+
+Games are my favorite side project:
+
+- Learning **Godot**, with **Unreal Engine** next on my list
+- Developing small homebrew projects for **PS5** and **Wii U**
+- Testing PC ports of classic games
+
+## Also
+
+- Microsoft Office Specialist
+
+## Contact
+
+Have a project in mind? Message me on [LinkedIn](https://www.linkedin.com/in/iuridias-).
